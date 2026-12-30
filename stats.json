@@ -1,0 +1,32 @@
+{
+ "repo": "3900-monmouth-county-nj-gis-apis-for-agents-by-agentpopulation",
+ "title": "Monmouth County NJ GIS (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3934,
+ "unique_urls": 3934,
+ "services": 1,
+ "formats": {
+  "json": 3934
+ },
+ "categories": {
+  "Government & Open Data": 3934
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-20"
+ },
+ "selection_rule": "rows of one service, `Monmouth County NJ GIS (ArcGIS Online)` (https://services1.arcgis.com/PsDtSYIjNsyfjwcX); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Monmouth_County_NJ_GIS_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3934
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
